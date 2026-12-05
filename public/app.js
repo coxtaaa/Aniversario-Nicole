@@ -53,7 +53,7 @@ if (starsEl) {
 
 // ── Countdown ──
 function tick() {
-  const diff = new Date('2026-12-05T20:00:00') - new Date();
+  const diff = new Date('2026-12-05T21:30:00') - new Date();
   const ids = ['cd-days', 'cd-hours', 'cd-mins', 'cd-secs'];
   
   if (diff <= 0) { 
